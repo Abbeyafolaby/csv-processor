@@ -1,0 +1,13 @@
+id,name,age,grade,score
+1,John Doe,20,A,95.5
+2,Jane Smith,22,B,87.0
+3,Bob Johnson,19,A,92.3
+4,Alice Brown,21,C,78.5
+5,Charlie Wilson,23,B,88.5
+6,Diana Prince,20,A,99.0
+7,Eve Adams,22,C,65.0
+8,Frank Castle,24,B,82.0
+9,Grace Lee,21,A,94.2
+10,Henry Zhang,20,A,91.8
+11,Invalid Record,25,INVALID,not_a_number
+12,Missing Fields,19,A

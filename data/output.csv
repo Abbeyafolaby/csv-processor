@@ -1,0 +1,8 @@
+id,name,age,grade,score
+1,John Doe,20,A,95.50
+3,Bob Johnson,19,A,92.30
+6,Diana Prince,20,A,99.00
+9,Grace Lee,21,A,94.20
+10,Henry Zhang,20,A,91.80
+
+summary: 5 records written, average score: 94.56
